@@ -1,5 +1,5 @@
-import CatatanKeuangan from "./catatan-keuangan";
+import Aplikasi from "./aplikasi";
 
 export default function Home() {
-  return <CatatanKeuangan />;
+  return <Aplikasi />;
 }
